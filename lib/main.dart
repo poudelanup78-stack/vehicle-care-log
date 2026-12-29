@@ -1,19 +1,4 @@
-import 'package:flutter/material.dart';
-import 'theme.dart';
-import 'screens/welcome_screen.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:vehicle_care_log/app.dart';
 
-void main() => runApp(const VehicleCareLogApp());
-
-class VehicleCareLogApp extends StatelessWidget {
-  const VehicleCareLogApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Vehicle Care Log',
-      debugShowCheckedModeBanner: false,
-      theme: buildTheme(),
-      home: const WelcomeScreen(),
-    );
-  }
-}
+void main() => runApp(const App());
